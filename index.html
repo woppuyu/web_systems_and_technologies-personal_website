@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Interests</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>My Personal Interests</h1>
+        <p>A glimpse into the things that inspire and motivate me in life.</p>
+    </header>
+
+    <main>
+        <section class="interest-section">
+            <figure>
+                <img src="images/1.png" alt="Photography">
+                <figcaption>Coding - Building applications and solving problems through programming</figcaption>
+            </figure>
+        </section>
+
+        <section class="interest-section">
+            <figure>
+                <img src="images/2.jpg" alt="Music">
+                <figcaption>Reading - Exploring different worlds and expanding knowledge through books</figcaption>
+            </figure>
+        </section>
+
+        <section class="interest-section">
+            <figure>
+                <img src="images/3.png" alt="Travel">
+                <figcaption>Music - Exploring different genres and learning to play instruments</figcaption>
+            </figure>
+        </section>
+
+        <section class="interest-section">
+            <figure>
+                <img src="images/4.png" alt="Cooking">
+                <figcaption>Food - Exploring different cuisines and discovering new flavors</figcaption>
+            </figure>
+        </section>
+
+        <section class="interest-section">
+            <figure>
+                <img src="images/5.png" alt="Technology">
+                <figcaption>Gaming - Immersing in virtual worlds and enjoying interactive entertainment</figcaption>
+            </figure>
+        </section>
+    </main>
+
+    <button id="scrollToTop" class="scroll-btn">Scroll to Top</button>
+
+    <!-- Custom Welcome Modal -->
+    <div id="welcomeModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Welcome!</h2>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <p>Welcome to my personal interests page! Feel free to explore and learn more about what inspires me.</p>
+                <div class="modal-icon">🎉</div>
+            </div>
+            <div class="modal-footer">
+                <button id="themeToggleBtn" class="theme-toggle-btn">🌙 Dark Mode</button>
+                <button id="modalCloseBtn" class="modal-btn">Get Started</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Image Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <div class="lightbox-content">
+            <img id="lightboxImage" src="" alt="">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
